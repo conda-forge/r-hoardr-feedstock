@@ -3,7 +3,7 @@
 
 package:
   name: r-hoardr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6e703357f9bdf887c2640b7e9edc657255dd1dc0457fbca1a5e2d850da0cd439
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
